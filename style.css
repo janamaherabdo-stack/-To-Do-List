@@ -1,0 +1,50 @@
+body {
+                    background-color: aliceblue;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    font-family: Arial, Helvetica, sans-serif;
+}
+
+.app {
+                    background-color: white;
+                    border-radius: 12px;
+                    padding: 20px;
+                    text-align: center;
+                    gap: 30px;
+
+}
+
+h1 {
+                    color: #14d;
+}
+
+button {
+                    background-color: #14d;
+                    border-radius: 5px;
+                    color: white;
+                    padding: 9px 12px;
+                    cursor: pointer;
+}
+
+#massage {
+                    font-weight: bold;
+                    color: red;
+
+}
+
+li {
+                    background-color: aliceblue;
+                    padding: 12px;
+                    border-radius: 8px;
+
+}
+
+li span {
+                    display: block;
+                    font-weight: bold;
+}
+
+li input {
+                    margin-top: 10px;
+}
